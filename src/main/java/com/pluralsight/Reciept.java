@@ -5,6 +5,6 @@ public class Reciept {
         String fruit = "Watermelon";
         double price = 4.99;
         int quanity = 3;
-        System.out.println("You bought " + quanity + " " + fruit + " for $" + price + "." );
+        System.out.println("You bought " + quanity + " " + fruit + " for $" + price + ". " );
     }
 }
